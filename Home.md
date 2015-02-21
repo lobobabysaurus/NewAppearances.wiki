@@ -7,13 +7,14 @@ This is the official Wiki for the New Appearances Salon site overhaul project.  
 The original New Appearances Salon website is absolutely horrendous.  This project's goal is to overhaul it so that it can be updated easily and cleanly.  
 We also want to try to make it look pretty, show more information, teach ourselves new technologies, and once the business site is completed, try to replace some of the current systems we use.
 
-##Tutorials
-* [Getting Setup](GettingSetup.md)
+##Guides
+* [Getting Setup](Guides/GettingSetup.md)
+* [Utilized Technologies](Guides/Technologies.md)
 
 ##Django Applications
-* [Base](Base.md)
-* [Home](HomePage.md)
-* [Services](Services.md)
+* [Base](Apps/Base.md)
+* [Home](Apps/HomePage.md)
+* [Services](Apps/Services.md)
 
 ## Adding Content
 
