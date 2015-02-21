@@ -1,25 +1,33 @@
-# Welcome
+# New Appearances Salon Wiki
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+This is the official Wiki for the New Appearances Salon site overhaul project.  This will be the central documentation for all features and high level descriptions
 
-## Wiki features
+## Project Purpose
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+The original New Appearances Salon website is absolutely horrendous.  This project's goal is to overhaul it so that it can be updated easily and cleanly.  
+We also want to try to make it look pretty, show more information, teach ourselves new technologies, and once the business site is completed, try to replace some of the current systems we use.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+##Tutorials
+* [Getting Setup](GettingSetup.md)
 
-Go ahead and try:
+##Django Applications
+* [Base](Base.md)
+* [Home](HomePage.md)
+* [Services](Services.md)
+
+## Adding Content
+
+To add to the wiki, clone the following repo, change or add whatever you need to and push your changes up
 
 ```
 $ git clone https://philsim7@bitbucket.org/philsim7/newappearances.git/wiki
 ```
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
 
 ## Syntax highlighting
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+You can highlight snippets of text (we use the excellent [Pygments][] library).
 
 [Pygments]: http://pygments.org/
 
@@ -37,6 +45,3 @@ def wiki_rocks(text):
 
 You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
 [lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
