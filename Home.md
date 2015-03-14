@@ -17,6 +17,9 @@ We also want to try to make it look pretty, show more information, teach ourselv
 * [Home](Apps/HomePage.md)
 * [Services](Apps/Services.md)
 
+## Development
+* [Documentation Standards](
+
 ## Adding Content
 
 To add to the wiki, clone the following repo, change or add whatever you need to and push your changes up
