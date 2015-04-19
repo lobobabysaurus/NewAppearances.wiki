@@ -18,14 +18,14 @@ We also want to try to make it look pretty, show more information, teach ourselv
 * [Services](Apps/Services.md)
 
 ## Development
-* [Documentation Standards](
+* [Documentation Standards](Development/Documentation.md)
 
 ## Adding Content
 
 To add to the wiki, clone the following repo, change or add whatever you need to and push your changes up
 
 ```
-$ git clone https://philsim7@bitbucket.org/philsim7/newappearances.git/wiki
+$ git clone https://<your username>@bitbucket.org/philsim7/newappearances.git/wiki
 ```
 
 
