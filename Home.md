@@ -14,13 +14,18 @@ We also want to try to make it look pretty, show more information, teach ourselv
 
 ##Django Applications
 * [Base](Apps/Base.md)
+* [Contact](Apps/Contact.md)
 * [Home](Apps/HomePage.md)
+* [Hours](Apps/Hours.md)
+* [Location](Apps/Location.md)
+* [Products](Apps/Products.md)
 * [Services](Apps/Services.md)
 
 ## Development
 * [Documentation Standards](Development/Documentation.md)
+* [Tools](Development/Tools.md)
 
-## Adding Content
+## Adding Wiki Content
 
 To add to the wiki, clone the following repo, change or add whatever you need to and push your changes up
 
