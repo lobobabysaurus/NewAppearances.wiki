@@ -10,7 +10,6 @@ We also want to try to make it look pretty, show more information, teach ourselv
 ##Guides
 * [Getting Setup](Guides/GettingSetup.md)
 * [Wiki Contribution](Guides/Wiki.md)
-* [Utilized Technologies](Guides/Technologies.md)
 
 ##Django Applications
 * [Base](Apps/Base.md)
