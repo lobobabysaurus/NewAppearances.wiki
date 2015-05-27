@@ -1,4 +1,4 @@
-# Location
+# Directions
 ## Model
 ## View
 ## Template

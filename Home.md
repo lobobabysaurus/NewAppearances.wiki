@@ -16,7 +16,7 @@ We also want to try to make it look pretty, show more information, teach ourselv
 * [Contact](Apps/Contact.md)
 * [Home](Apps/HomePage.md)
 * [Hours](Apps/Hours.md)
-* [Location](Apps/Location.md)
+* [Directions](Apps/Directions.md)
 * [Products](Apps/Products.md)
 * [Services](Apps/Services.md)
 
