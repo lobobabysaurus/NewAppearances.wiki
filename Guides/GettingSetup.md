@@ -65,12 +65,12 @@ It is used by Django for the processing of Images and ImageFields in the system.
 It can be installed with sudo pip3 install pillow
 ### PyYAML
 [PyYAML](http://pyyaml.org/) is a tool for processing YAML in Python.  Django allows for database data to be exported in different formats.  
-Since YAML is most human friendly it has been selected to be teh format for our database fixtures.  
+Since YAML is most human friendly it has been selected to be the format for our database fixtures.  
 It can be installed through sudo pip3 install pyyaml
 ### Epydoc
 [Epydoc](http://epydoc.sourceforge.net/) is a tool used for creating Python documentation.  
 Django has a built in documentation system which is used, and this supplements Django's tool where it is lacking.
-In can be installed with sudo pip3 install epydoc
+In can be installed with sudo apt-get install python-epydoc  
 ### Docutils  
 Django's built in documentation system requires a tool called [Docutils](http://docutils.sourceforge.net/).  
 It is used for processing [reStructuredText](http://docutils.sourceforge.net/rst.html)  
