@@ -96,6 +96,10 @@ It can be installed with sudo pip3 install django
 [Django-localflavor](https://github.com/django/django-localflavor) is a Django plugin that gives support for different region specific data.  
 In this project it is used to store US State info in a Form/Model.  
 It can be installed with sudo pip3 install django-localflavor  
+### Install Django-widget-tweaks
+[Django-widget-tweaks](https://pypi.python.org/pypi/django-widget-tweaks) is a Django plugin that tries to help make django form templates more friendly.  
+It allows one to do more customized rendering of Django form fields and is used in this project to apply css classes to form inputs.  
+It can be installed with sudo pip3 install django-widget-tweaks  
 
 ## Database Setup
 ### Install MySQL
